@@ -1,6 +1,6 @@
 ## TODO 
 
-##### DarioSanfilippo — 02/04/23
+##### Dario Sanfilippo — 02/04/23
 
 - double-precision support
 - being able to sync the playback of the wave file and the offline plot
@@ -9,7 +9,7 @@
 - floating plot windows, so that they are not mutually exclusive
 - freeze the continuous plot when click-holding on it
 
-##### DarioSanfilippo — 03/04/23
+##### Dario Sanfilippo — 03/04/23
 
 This is something that I've mentioned a few times and that it is not only a FaustIDE issue. In particular, being able to inspect a signal from any point of a circuit without doing a major refactoring of the code would be necessary in my opinion, as the bargraph primitives are block-rate, whereas you often need to see what happens to a signal sample-wise to debug.
 
