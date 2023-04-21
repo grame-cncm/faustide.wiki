@@ -1,5 +1,9 @@
 ## TODO 
 
+##### 21/04/23
+
+- add the `soundfile` primitive
+
 ##### Dario Sanfilippo — 02/04/23
 
 - double-precision support
