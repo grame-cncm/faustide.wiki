@@ -2,7 +2,7 @@
 
 ##### 21/04/23
 
-- add the `soundfile` primitive
+- add support for the `soundfile` primitive
 
 ##### Dario Sanfilippo — 02/04/23
 
