@@ -8,7 +8,7 @@ Maybe it could only be possible if downloading the app? I'm not sure if it's rea
 
 ##### Stephane - 21/04/23
 
-- add support for the `soundfile` primitive : **in process**
+- add support for the `soundfile` primitive : **in progress**
 
 ##### Dario Sanfilippo — 02/04/23
 
