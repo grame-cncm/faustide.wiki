@@ -2,9 +2,9 @@
 
 ##### Dario Sanfilippo — 08/04/24
 
-Being able to sync the code in the IDE with a local version would also be amazing; I've lost a lot of code forgetting to update my local copy and then accidentally closing the file on the IDE.
+- Being able to sync the code in the IDE with a local version would also be amazing; I've lost a lot of code forgetting to update my local copy and then accidentally closing the file on the IDE. Maybe it could only be possible if downloading the app? I'm not sure if it's realistic but I'd love to load a local .dsp file in the IDE, do my changes in the IDE, and have those changes being reflected in the local file.
 
-Maybe it could only be possible if downloading the app? I'm not sure if it's realistic but I'd love to load a local .dsp file in the IDE, do my changes in the IDE, and have those changes being reflected in the local file.
+- If you can select an x-position, you can have the cursor anywhere and zoom to that value. Otherwise, I'd lock whatever the position the cursor is at and zoom on that one.
 
 ##### Stephane - 21/04/23
 
