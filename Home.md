@@ -1,8 +1,14 @@
 ## Features request 
 
-##### 21/04/23
+##### Dario Sanfilippo — 08/04/24
 
-- add support for the `soundfile` primitive
+Being able to sync the code in the IDE with a local version would also be amazing; I've lost a lot of code forgetting to update my local copy and then accidentally closing the file on the IDE.
+
+Maybe it could only be possible if downloading the app? I'm not sure if it's realistic but I'd love to load a local .dsp file in the IDE, do my changes in the IDE, and have those changes being reflected in the local file.
+
+##### Stephane - 21/04/23
+
+- add support for the `soundfile` primitive : **in process**
 
 ##### Dario Sanfilippo — 02/04/23
 
