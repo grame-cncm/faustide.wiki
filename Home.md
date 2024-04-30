@@ -8,7 +8,7 @@
 
 ##### Stephane - 21/04/23
 
-- add support for the `soundfile` primitive : **in progress**
+- add support for the `soundfile` primitive : **done**
 
 ##### Dario Sanfilippo — 02/04/23
 
